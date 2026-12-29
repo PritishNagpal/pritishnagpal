@@ -1,6 +1,6 @@
 # Hi, I'm Pritish 👋
 
-I'm a frontend engineer at **Wayground (formerly Quizizz)**, where I build learning and assessment products used by millions of students and teachers.
+I'm a Software Engineer at **Wayground (formerly Quizizz)**, where I build learning and assessment products used by millions of students and teachers.
 
 I enjoy the harder parts of frontend work: micro-frontend architecture, complex editors, real-time classroom tools and web performance.
 
